@@ -1,0 +1,6 @@
+{
+  "name": "Real Boxing Championship",
+  "description": "Realistic 3D championship boxing game featuring 8 distinct articulated fighters, Rapier physics combat, intelligent AI opponents, professional arena lighting, Web Audio foley, and full desktop and Android touch controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
